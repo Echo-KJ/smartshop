@@ -1,0 +1,14 @@
+{
+  "name": "static-ecommerce-demo",
+  "version": "1.0.0",
+  "description": "Static e-commerce demo with client-side cart and mock checkout",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

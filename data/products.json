@@ -1,0 +1,264 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Bluetooth Headphones",
+    "slug": "wireless-bluetooth-headphones",
+    "description": "Premium noise-cancelling wireless headphones with exceptional sound quality and comfort.",
+    "full_description": "Experience immersive audio with our premium wireless headphones. Featuring active noise cancellation, 30-hour battery life, and comfortable over-ear design perfect for travel, work, or relaxation. Includes carrying case and charging cable.",
+    "price": 199.99,
+    "sale_price": 149.99,
+    "category": "electronics",
+    "tags": ["headphones", "wireless", "bluetooth", "audio", "noise-cancelling"],
+    "rating": 4.5,
+    "review_count": 128,
+    "stock": 25,
+    "images": [
+      "https://m.media-amazon.com/images/I/51CnDMbXZzL._SY606_.jpg",
+      "https://m.media-amazon.com/images/I/41tF+8W-OUL._SS40_.jpg",
+      "https://m.media-amazon.com/images/I/71MeyrJd5GL._SY450_.jpg"
+    ],
+    "specs": {
+      "Battery Life": "30 hours",
+      "Connectivity": "Bluetooth 5.0",
+      "Noise Cancellation": "Active",
+      "Weight": "265g",
+      "Color": "Black"
+    },
+    "variants": {
+      "color": [
+        {"name": "Black", "value": "black"},
+        {"name": "Silver", "value": "silver"},
+        {"name": "Blue", "value": "blue"}
+      ]
+    },
+    "reviews": [
+      {
+        "author": "Sarah Johnson",
+        "rating": 5,
+        "date": "2024-01-15",
+        "comment": "Absolutely love these headphones! The sound quality is incredible and they're so comfortable for long listening sessions."
+      },
+      {
+        "author": "Mike Chen",
+        "rating": 4,
+        "date": "2024-01-10",
+        "comment": "Great headphones overall. Battery life is as advertised and noise cancellation works well."
+      }
+    ],
+    "created_at": "2024-01-01"
+  },
+  {
+    "id": 2,
+    "title": "Organic Cotton T-Shirt",
+    "slug": "organic-cotton-t-shirt",
+    "description": "Soft and sustainable organic cotton t-shirt available in multiple colors.",
+    "full_description": "Made from 100% certified organic cotton, this t-shirt offers exceptional comfort and durability. Breathable fabric keeps you cool while being gentle on your skin and the environment. Perfect for everyday wear.",
+    "price": 29.99,
+    "category": "clothing",
+    "tags": ["clothing", "t-shirt", "organic", "cotton", "sustainable"],
+    "rating": 4.2,
+    "review_count": 89,
+    "stock": 100,
+    "images": [
+      "https://m.media-amazon.com/images/I/41ITY79hWUL._SX679_.jpg",
+      "https://m.media-amazon.com/images/I/416-MjCHmvL._SY679_.jpg"
+    ],
+    "specs": {
+      "Material": "100% Organic Cotton",
+      "Fit": "Regular",
+      "Care": "Machine wash cold",
+      "Origin": "Made in USA"
+    },
+    "variants": {
+      "size": [
+        {"name": "Small", "value": "s"},
+        {"name": "Medium", "value": "m"},
+        {"name": "Large", "value": "l"},
+        {"name": "X-Large", "value": "xl"}
+      ],
+      "color": [
+        {"name": "White", "value": "white"},
+        {"name": "Black", "value": "black"},
+        {"name": "Navy", "value": "navy"},
+        {"name": "Green", "value": "green"}
+      ]
+    },
+    "reviews": [
+      {
+        "author": "Emma Davis",
+        "rating": 5,
+        "date": "2024-01-12",
+        "comment": "So soft and comfortable! The fit is perfect and I love that it's organic."
+      }
+    ],
+    "created_at": "2024-01-02"
+  },
+  {
+    "id": 3,
+    "title": "Stainless Steel Water Bottle",
+    "slug": "stainless-steel-water-bottle",
+    "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours or hot for 12 hours.",
+    "full_description": "Stay hydrated in style with our premium insulated water bottle. Double-wall vacuum insulation maintains temperature, while the durable stainless steel construction ensures long-lasting performance. BPA-free and leak-proof design.",
+    "price": 34.99,
+    "sale_price": 24.99,
+    "category": "home",
+    "tags": ["bottle", "water", "insulated", "stainless", "eco-friendly"],
+    "rating": 4.7,
+    "review_count": 203,
+    "stock": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/51ZEfajOlrL._AC_UL320_.jpg",
+      "https://m.media-amazon.com/images/I/81mrMggUQnS._AC_UL320_.jpg"
+    ],
+    "specs": {
+      "Capacity": "32oz",
+      "Material": "18/8 Stainless Steel",
+      "Insulation": "Double-wall vacuum",
+      "Lid Type": "Screw-top with carry handle"
+    },
+    "variants": {
+      "color": [
+        {"name": "Matte Black", "value": "black"},
+        {"name": "Stainless", "value": "stainless"},
+        {"name": "Blue", "value": "blue"},
+        {"name": "Green", "value": "green"}
+      ]
+    },
+    "reviews": [
+      {
+        "author": "Alex Thompson",
+        "rating": 5,
+        "date": "2024-01-08",
+        "comment": "This bottle is amazing! Ice stayed frozen for over 24 hours. Perfect for hiking."
+      },
+      {
+        "author": "Jessica Lee",
+        "rating": 4,
+        "date": "2024-01-05",
+        "comment": "Great quality and keeps my coffee hot all morning. Love the design!"
+      }
+    ],
+    "created_at": "2024-01-03"
+  },
+  {
+    "id": 4,
+    "title": "Smart Fitness Watch",
+    "slug": "smart-fitness-watch",
+    "description": "Advanced fitness tracking smartwatch with heart rate monitoring and GPS.",
+    "full_description": "Track your fitness journey with precision. This smartwatch features continuous heart rate monitoring, built-in GPS, sleep tracking, and 7-day battery life. Water-resistant and compatible with both iOS and Android.",
+    "price": 299.99,
+    "category": "electronics",
+    "tags": ["watch", "fitness", "smartwatch", "tracking", "health"],
+    "rating": 4.3,
+    "review_count": 167,
+    "stock": 15,
+    "images": [
+      "https://m.media-amazon.com/images/I/61rmkmqD5VL._AC_UY218_.jpg",
+      "https://m.media-amazon.com/images/I/71en3JPb0YL._AC_UL320_.jpg"
+    ],
+    "specs": {
+      "Display": "1.4\" AMOLED",
+      "Battery": "7 days",
+      "Water Resistance": "50m",
+      "GPS": "Built-in",
+      "Compatibility": "iOS & Android"
+    },
+    "variants": {
+      "size": [
+        {"name": "40mm", "value": "40mm"},
+        {"name": "44mm", "value": "44mm"}
+      ],
+      "color": [
+        {"name": "Black", "value": "black"},
+        {"name": "Silver", "value": "silver"}
+      ]
+    },
+    "reviews": [
+      {
+        "author": "David Wilson",
+        "rating": 5,
+        "date": "2024-01-14",
+        "comment": "Excellent fitness tracker! The GPS is accurate and battery life is impressive."
+      }
+    ],
+    "created_at": "2024-01-04"
+  },
+  {
+    "id": 5,
+    "title": "Ceramic Coffee Mug Set",
+    "slug": "ceramic-coffee-mug-set",
+    "description": "Set of 4 handcrafted ceramic mugs perfect for your morning coffee or tea.",
+    "full_description": "Elevate your coffee experience with these beautifully crafted ceramic mugs. Each mug is unique with its subtle variations, featuring a comfortable handle and perfect size for your favorite beverages. Dishwasher and microwave safe.",
+    "price": 39.99,
+    "category": "home",
+    "tags": ["mugs", "coffee", "ceramic", "kitchen", "set"],
+    "rating": 4.6,
+    "review_count": 74,
+    "stock": 200,
+    "images": [
+      "https://m.media-amazon.com/images/I/81oO2bd-yDL._AC_UL320_.jpg",
+      "https://m.media-amazon.com/images/I/71CPJWnCReL._AC_UL320_.jpg"
+    ],
+    "specs": {
+      "Material": "Stoneware Ceramic",
+      "Capacity": "12oz each",
+      "Set Includes": "4 mugs",
+      "Care": "Dishwasher & microwave safe"
+    },
+    "reviews": [
+      {
+        "author": "Maria Garcia",
+        "rating": 5,
+        "date": "2024-01-09",
+        "comment": "Beautiful mugs! They feel great in hand and the quality is outstanding."
+      }
+    ],
+    "created_at": "2024-01-05"
+  },
+  {
+    "id": 6,
+    "title": "Portable External Battery",
+    "slug": "portable-external-battery",
+    "description": "High-capacity portable charger for smartphones and other USB devices.",
+    "full_description": "Never run out of power again. This compact yet powerful external battery can charge most smartphones 3-4 times on a single charge. Features fast charging technology and multiple USB ports for charging multiple devices simultaneously.",
+    "price": 49.99,
+    "sale_price": 34.99,
+    "category": "electronics",
+    "tags": ["battery", "charger", "portable", "power", "usb"],
+    "rating": 4.4,
+    "review_count": 312,
+    "stock": 75,
+    "images": [
+      "https://m.media-amazon.com/images/I/512-Gzw0y5L._AC_UY218_.jpg",
+      "https://m.media-amazon.com/images/I/41kUmnxmAxL._AC_UY218_.jpg"
+    ],
+    "specs": {
+      "Capacity": "10000mAh",
+      "Output": "2x USB-A, 1x USB-C",
+      "Input": "USB-C",
+      "Weight": "210g"
+    },
+    "variants": {
+      "color": [
+        {"name": "Black", "value": "black"},
+        {"name": "White", "value": "white"},
+        {"name": "Blue", "value": "blue"}
+      ]
+    },
+    "reviews": [
+      {
+        "author": "James Brown",
+        "rating": 5,
+        "date": "2024-01-11",
+        "comment": "This power bank is a lifesaver! Compact but holds enough charge for multiple devices."
+      },
+      {
+        "author": "Lisa Taylor",
+        "rating": 4,
+        "date": "2024-01-07",
+        "comment": "Great value for the price. Charges my phone quickly and holds charge well."
+      }
+    ],
+    "created_at": "2024-01-06"
+  }
+]
